@@ -12,3 +12,11 @@ jobs:
     steps:
       - name: Print a welcome message
         run: echo "welcome"
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: show files
+        run: ls -la
+
+
